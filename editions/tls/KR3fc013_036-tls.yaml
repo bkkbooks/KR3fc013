@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc013/tls/v1/juan/36
+seq: 36
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 見裹裹法除爲裹裹下兩裹法除爲分裹下分裹法乘爲兩今有買粉錢二百三十四兩每裹三兩二錢問買幾裹荅曰七十三裹四兩二錢半下錢裹價除之裹下分裹法乘爲兩裹法三十四兩今有沙金一百三十一兩每銖賣鈔一兩二錢五分問金幾銖賣鈔幾何荅曰金三千一百四十四銖鈔三千九百三十兩置金以二四乘之兩上錠百銖得三千一百四十四銖爲實以價乘之又置金三因得鈔八因得銖鈔今有錢三十三兩二錢五分買絲二斤十二兩八銖問每斤該鈔幾何荅曰一十二兩置錢以絲斤爲兩搭入零兩以二十四乘之
+  hash: sha256:d978d6bd4b076fe3693b610872315b8d957732f73d46d3480c28b2c32ece0f42
+metadata:
+  title: 丁巨算法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc013.xml
+hash: sha256:f94009b110f1f889c96edd3edbe434a5e76d9cbb70fe927fd0f6d69b7235c8c8

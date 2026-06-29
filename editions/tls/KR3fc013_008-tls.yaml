@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc013/tls/v1/juan/8
+seq: 8
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 荅曰壯力引四十五石七分石之五弱力引三十四石七分石之二老力引一十一石七分石之三置位復除也如方程以正負術入之先以中行加左行上中下以右行直除之上空中下又二因左行中下又以中行直除之上下上法下實卽老軍七人力引八十石以七除八十石得一十一石七分石之三卽老軍數求中行減一十一石七分石之三中行得六十八石七分石之四折半得三十四石七分石之二卽弱軍數以求右行減去三十四石七分石之二餘四十五石七分石之五卽壯軍數謌曰草垛添尖以元乘今折半積眞三角添
+  hash: sha256:3f64494093b248b1063ad0454efcf668839ed45870036d9478322e15a395aaa4
+metadata:
+  title: 丁巨算法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc013.xml
+hash: sha256:7ae3d28ccc74f2e7d81ef70bf82aec0e236dbb3a3f0ad86808c258b4e1c5492a

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc013/tls/v1/juan/13
+seq: 13
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 丁巨算法
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc013.xml
+hash: sha256:939d1d5f892ce42d4962a609ec1b28ab0f11e564d1eede20e315a22205b09e40
