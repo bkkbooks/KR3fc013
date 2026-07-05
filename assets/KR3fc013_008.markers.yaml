@@ -5,7 +5,6 @@ markers:
   body:
   - {type: 'tls:seg', offset: 0, content: '', id: KR3fc013_tls_001-p4.s1}
   - {type: line-break, offset: 0, content: '', id: KX_1_dup3, _xml_error: duplicate-id, _xml_original_id: KX_1}
-  - {type: substitution, offset: 0, original: 荅, replacement: 答, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3494}}
   - {type: 'tls:seg', offset: 15, content: '', id: KR3fc013_tls_001-p4.s2}
   - {type: line-break, offset: 15, content: '', id: KX_2_dup4, _xml_error: duplicate-id, _xml_original_id: KX_2}
   - {type: 'tls:seg', offset: 30, content: '', id: KR3fc013_tls_001-p4.s3}
@@ -20,25 +19,19 @@ markers:
   - {type: line-break, offset: 71, content: '', id: KX_11_dup4, _xml_error: duplicate-id, _xml_original_id: KX_11}
   - {type: 'tls:seg', offset: 84, content: '', id: KR3fc013_tls_001-p4.s12}
   - {type: line-break, offset: 84, content: '', id: KX_12_dup4, _xml_error: duplicate-id, _xml_original_id: KX_12}
-  - {type: substitution, offset: 92, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3192}}
   - {type: 'tls:seg', offset: 99, content: '', id: KR3fc013_tls_001-p4.s13}
   - {type: line-break, offset: 99, content: '', id: KX_13_dup4, _xml_error: duplicate-id, _xml_original_id: KX_13}
   - {type: 'tls:seg', offset: 116, content: '', id: KR3fc013_tls_001-p4.s14}
   - {type: line-break, offset: 116, content: '', id: KX_14_dup4, _xml_error: duplicate-id, _xml_original_id: KX_14}
-  - {type: substitution, offset: 118, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3192}}
   - {type: 'tls:seg', offset: 133, content: '', id: KR3fc013_tls_001-p4.s15}
   - {type: line-break, offset: 133, content: '', id: KX_15_dup4, _xml_error: duplicate-id, _xml_original_id: KX_15}
   - {type: 'tls:seg', offset: 150, content: '', id: KR3fc013_tls_001-p4.s16}
   - {type: line-break, offset: 150, content: '', id: KX_16_dup4, _xml_error: duplicate-id, _xml_original_id: KX_16}
-  - {type: substitution, offset: 159, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3192}}
   - {type: 'tls:seg', offset: 167, content: '', id: KR3fc013_tls_001-p4.s17}
   - {type: line-break, offset: 167, content: '', id: KX_17_dup4, _xml_error: duplicate-id, _xml_original_id: KX_17}
   - {type: 'tls:seg', offset: 184, content: '', id: KR3fc013_tls_001-p4.s18}
   - {type: line-break, offset: 184, content: '', id: KX_18_dup4, _xml_error: duplicate-id, _xml_original_id: KX_18}
-  - {type: substitution, offset: 188, original: 卽, replacement: 即, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3192}}
   - {type: 'tls:seg', offset: 192, content: '', id: KR3fc013_tls_001-p4.s19}
   - {type: line-break, offset: 192, content: '', id: KX_19_dup4, _xml_error: duplicate-id, _xml_original_id: KX_19}
-  - {type: substitution, offset: 192, original: 謌, replacement: 歌, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1427}}
-  - {type: substitution, offset: 205, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3262}}
   back: []
-hash: sha256:2b0ec810eb9ef6ce8c89bd72d85141cd1346c5d670c8dd4430977674e6d6b6c4
+hash: sha256:9469bd7920c226159f9e7f007fd726ef00e1a506d3ca0842dd408fb43a409847
